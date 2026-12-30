@@ -4,7 +4,7 @@
 
 <p align="center"><img src="https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/hero.png" alt="Free VPN Subscriptions — hourly-refreshed free VPN subscriptions for Clash, sing-box, v2ray" width="780"></p>
 
-![узлы](https://img.shields.io/badge/узлы-0-brightgreen) ![живые](https://img.shields.io/badge/живые-1983-blue) ![медиана--rtt](https://img.shields.io/badge/медиана--rtt-0ms-orange) ![обновлено](https://img.shields.io/badge/обновлено-2026-12-29_18:29_UTC-informational)
+![узлы](https://img.shields.io/badge/узлы-0-brightgreen) ![живые](https://img.shields.io/badge/живые-1876-blue) ![медиана--rtt](https://img.shields.io/badge/медиана--rtt-0ms-orange) ![обновлено](https://img.shields.io/badge/обновлено-2026-12-30_00:03_UTC-informational)
 
 > **Самый простой способ получить рабочий бесплатный VPN — скопируйте ссылку подписки, вставьте в клиент, подключитесь.**  
 > Без регистрации. Без оплаты. Без установки каких-либо бинарников. Обновляется каждый час из публичных источников — каждый публикуемый узел несколько минут назад реально пропустил HTTP-трафик через sing-box.
@@ -91,10 +91,10 @@ proxy-groups:
 ## 📊 Статистика в реальном времени
 
 - **Выбрано узлов**: 0
-- **Живых во всех источниках**: 1983
+- **Живых во всех источниках**: 1876
 - **RTT самого быстрого узла**: 0 ms
 - **Медиана RTT**: 0 ms
-- **Последнее обновление (UTC)**: 2026-12-29 18:29 UTC
+- **Последнее обновление (UTC)**: 2026-12-30 00:03 UTC
 
 ## ❓ Часто задаваемые вопросы
 
