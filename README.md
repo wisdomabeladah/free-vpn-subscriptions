@@ -4,7 +4,7 @@
 
 <p align="center"><img src="https://github.com/Au1rxx/free-vpn-subscriptions/raw/main/assets/hero.png" alt="Free VPN Subscriptions — hourly-refreshed free VPN subscriptions for Clash, sing-box, v2ray" width="780"></p>
 
-![nodes](https://img.shields.io/badge/nodes-0-brightgreen) ![alive](https://img.shields.io/badge/alive-1719-blue) ![median--rtt](https://img.shields.io/badge/median--rtt-0ms-orange) ![updated](https://img.shields.io/badge/updated-2027-01-01_05:42_UTC-informational)
+![nodes](https://img.shields.io/badge/nodes-0-brightgreen) ![alive](https://img.shields.io/badge/alive-1722-blue) ![median--rtt](https://img.shields.io/badge/median--rtt-0ms-orange) ![updated](https://img.shields.io/badge/updated-2027-01-01_14:21_UTC-informational)
 
 > **The easiest way to get a working free VPN — copy a subscription link, paste it into your client, connect.**  
 > No signup. No payment. No installation of binaries. Refreshed hourly from public sources — every published node has demonstrably forwarded real HTTP traffic through sing-box minutes ago.
@@ -91,10 +91,10 @@ New to VPN clients? Pick your platform and follow the tutorial:
 ## 📊 Live Stats
 
 - **Nodes selected**: 0
-- **Alive across all sources**: 1719
+- **Alive across all sources**: 1722
 - **Fastest node RTT**: 0 ms
 - **Median RTT**: 0 ms
-- **Last updated (UTC)**: 2027-01-01 05:42 UTC
+- **Last updated (UTC)**: 2027-01-01 14:21 UTC
 
 ## ❓ FAQ
 
