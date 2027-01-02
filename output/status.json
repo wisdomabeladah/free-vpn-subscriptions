@@ -1,10 +1,10 @@
 {
-  "total_fetched": 3028,
-  "total_alive": 1865,
+  "total_fetched": 3029,
+  "total_alive": 1949,
   "total_selected": 0,
   "by_source": {},
   "by_protocol": {},
   "median_latency_ms": 0,
   "min_latency_ms": 0,
-  "generated_at_unix": 1798856666
+  "generated_at_unix": 1798883467
 }
